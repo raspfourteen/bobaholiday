@@ -1,0 +1,5 @@
+body {
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(45deg, #FF00FF 0%, #995555 50%, #00FF00 100%);
+}
